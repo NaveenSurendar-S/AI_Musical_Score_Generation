@@ -1,6 +1,5 @@
 # AI-Based Musical Score Generation from Hummed Audio
 
-![Project banner](banner.png)
 
 Hum a tune and get it back as **sheet music**. This project detects the pitch of a hummed
 recording, turns it into musical notes, and exports **MIDI** and **MusicXML** files that can be
